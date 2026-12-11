@@ -1,6 +1,6 @@
 package com.serilum.campfirespawnandtweaks.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.campfirespawnandtweaks.util.Reference;
 
 import java.util.Arrays;

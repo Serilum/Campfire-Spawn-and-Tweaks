@@ -1,7 +1,7 @@
 package com.serilum.campfirespawnandtweaks.util;
 
 import com.mojang.datafixers.util.Pair;
-import com.natamus.collective.functions.*;
+import com.serilum.collective.functions.*;
 import com.serilum.campfirespawnandtweaks.config.ConfigHandler;
 import com.serilum.campfirespawnandtweaks.data.Constants;
 import com.serilum.campfirespawnandtweaks.events.CampfireEvent;

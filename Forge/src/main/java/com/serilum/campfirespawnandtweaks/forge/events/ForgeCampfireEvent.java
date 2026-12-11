@@ -1,7 +1,7 @@
 package com.serilum.campfirespawnandtweaks.forge.events;
 
 import com.serilum.campfirespawnandtweaks.events.CampfireEvent;
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
